@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "corpus_frontmatter.schema.json",
+  "title": "CorpusFrontMatter",
+  "description": "YAML front-matter written at the top of every data/processed/corpus/<slug>.md by the ingestion pipeline. This is chunk-level provenance: how a document was turned into Markdown, with which model, and what it points back to.",
+  "type": "object",
+  "required": ["source_file", "doc_title", "source_format", "extraction_method", "extracted_at"],
+  "properties": {
+    "source_file": { "type": "string", "description": "Relative path to the original file in data/raw/." },
+    "doc_title": { "type": "string" },
+    "source_format": { "type": "string", "description": "pdf | docx | pptx | xlsx." },
+    "pages_total": { "type": "integer", "description": "VLM route: total pages in the (converted) PDF." },
+    "pages_extracted": { "type": "integer", "description": "VLM route: pages actually extracted (may be capped)." },
+    "sheets_total": { "type": "integer", "description": "xlsx route: total worksheets." },
+    "sheets_extracted": { "type": "integer", "description": "xlsx route: non-empty worksheets extracted." },
+    "as_of": { "type": ["string", "null"], "description": "Date label heuristically parsed from the filename." },
+    "as_of_source": { "type": "string" },
+    "extraction_method": {
+      "type": "string",
+      "description": "Human-readable description of the route used (VLM-per-page, or openpyxl cell-read)."
+    },
+    "model": { "type": ["string", "null"], "description": "VLM model used; null for the no-API xlsx route." },
+    "render_dpi": { "type": "integer", "description": "VLM route only." },
+    "extracted_at": { "type": "string", "description": "ISO timestamp of extraction." }
+  }
+}

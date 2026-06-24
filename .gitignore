@@ -1,0 +1,23 @@
+# === OS / editor ===
+.DS_Store
+*.swp
+
+# === Python ===
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# === Secrets — NEVER commit ===
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Note: unlike a production data room, data/raw/ and data/processed/corpus/
+# ARE committed here on purpose — every source file is public-domain or
+# authored for this demo, so the corpus is safe to share.

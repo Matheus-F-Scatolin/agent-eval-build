@@ -1,0 +1,750 @@
+{
+  "ran_at": "20260624T192809Z",
+  "retriever_model": "claude-sonnet-4-6",
+  "judge_model": "claude-opus-4-8",
+  "n": 26,
+  "score": 0.95,
+  "counts": {
+    "correct": 25,
+    "incorrect": 1
+  },
+  "answer_correctness": 0.95,
+  "doc_recall": 0.3,
+  "page_recall": 0.25,
+  "abstention": 1.0,
+  "by_category": {
+    "APOLLO & HUMAN SPACEFLIGHT": {
+      "score": 1.0,
+      "n": 3
+    },
+    "MOONS": {
+      "score": 1.0,
+      "n": 4
+    },
+    "PLANETARY DATA": {
+      "score": 0.75,
+      "n": 4
+    },
+    "RECORDS & SUPERLATIVES": {
+      "score": 1.0,
+      "n": 3
+    },
+    "SOLAR SYSTEM & SCALE": {
+      "score": 1.0,
+      "n": 3
+    },
+    "SPACE TELESCOPES": {
+      "score": 1.0,
+      "n": 3
+    }
+  },
+  "cost_usd": 0.495,
+  "results": [
+    {
+      "question_id": 1,
+      "type": "answerable",
+      "category": "APOLLO & HUMAN SPACEFLIGHT",
+      "data_type": "answerable",
+      "subject": "Saturn V",
+      "question": "How tall was the Saturn V rocket?",
+      "expected": "110.6 meters (363 feet)",
+      "answer": "The Saturn V rocket stood **110.6 meters (363 feet) tall**.\n\nSources: (apollo_program_overview, p1)",
+      "verdict": "correct",
+      "reason": "The drafted answer matches the reference exactly with 110.6 meters (363 feet).",
+      "tool_calls": 1,
+      "cited_doc": "apollo_program_overview",
+      "cited_pages": [
+        1
+      ],
+      "doc_hit": false,
+      "page_hit": false,
+      "cost_usd": 0.0115,
+      "ret_usage": {
+        "in": 891,
+        "out": 106
+      },
+      "judge_usage": {
+        "in": 1023,
+        "out": 84
+      }
+    },
+    {
+      "question_id": 2,
+      "type": "answerable",
+      "category": "MOONS",
+      "data_type": "answerable",
+      "subject": "Saturn",
+      "question": "How many known moons does Saturn have according to the Fast Facts table (as of September 2009)?",
+      "expected": "53",
+      "answer": "According to the **Fast Facts table** in the corpus (as of September 2009), Saturn has **53 known moons** (‡). The accompanying footnote adds that Saturn also had 9 moons awaiting official confirmation at that time, which would bring the total to 62.\n\nSources: (our_solar_system_jpl, page 2)",
+      "verdict": "correct",
+      "reason": "The draft states Saturn has 53 known moons as of September 2009, matching the reference exactly, with accurate extra detail.",
+      "tool_calls": 2,
+      "cited_doc": "our_solar_system_jpl",
+      "cited_pages": [
+        2
+      ],
+      "doc_hit": true,
+      "page_hit": true,
+      "cost_usd": 0.0258,
+      "ret_usage": {
+        "in": 4846,
+        "out": 226
+      },
+      "judge_usage": {
+        "in": 1088,
+        "out": 96
+      }
+    },
+    {
+      "question_id": 3,
+      "type": "answerable",
+      "category": "PLANETARY DATA",
+      "data_type": "answerable",
+      "subject": "Jupiter",
+      "question": "What is the equatorial radius of Jupiter in kilometers?",
+      "expected": "71,492 km",
+      "answer": "Jupiter's equatorial radius is **71,492 kilometers**.\n\nThis figure comes from the fast-facts table in NASA/JPL's solar system overview, which lists Jupiter's equatorial radius directly.\n\n**Sources:** (our_solar_system_jpl, page 2)",
+      "verdict": "correct",
+      "reason": "The drafted answer states 71,492 km, exactly matching the reference figure.",
+      "tool_calls": 2,
+      "cited_doc": "our_solar_system_jpl",
+      "cited_pages": [
+        2
+      ],
+      "doc_hit": false,
+      "page_hit": false,
+      "cost_usd": 0.0187,
+      "ret_usage": {
+        "in": 2883,
+        "out": 176
+      },
+      "judge_usage": {
+        "in": 1071,
+        "out": 81
+      }
+    },
+    {
+      "question_id": 4,
+      "type": "answerable",
+      "category": "RECORDS & SUPERLATIVES",
+      "data_type": "answerable",
+      "subject": "Saturn V",
+      "question": "How much payload could the Saturn V deliver to low Earth orbit?",
+      "expected": "About 140,000 kilograms",
+      "answer": "The Saturn V could deliver approximately **140,000 kilograms (about 140 metric tons) to low Earth orbit**. It could also send roughly 48,600 kilograms on a trans-lunar injection trajectory toward the Moon, and remains the most powerful rocket to have flown successfully.\n\nSources: (apollo_program_overview, p1)",
+      "verdict": "correct",
+      "reason": "The draft matches the reference figure of about 140,000 kilograms to low Earth orbit, with additional correct context.",
+      "tool_calls": 2,
+      "cited_doc": "apollo_program_overview",
+      "cited_pages": [
+        1
+      ],
+      "doc_hit": false,
+      "page_hit": false,
+      "cost_usd": 0.0161,
+      "ret_usage": {
+        "in": 1691,
+        "out": 215
+      },
+      "judge_usage": {
+        "in": 1100,
+        "out": 93
+      }
+    },
+    {
+      "question_id": 5,
+      "type": "answerable",
+      "category": "SOLAR SYSTEM & SCALE",
+      "data_type": "answerable",
+      "subject": "Neptune",
+      "question": "In what year was Neptune discovered?",
+      "expected": "1846",
+      "answer": "Neptune was discovered in **1846**.\n\nSources: (our_solar_system_jpl, p2)",
+      "verdict": "correct",
+      "reason": "The draft states 1846, matching the reference exactly.",
+      "tool_calls": 1,
+      "cited_doc": "our_solar_system_jpl",
+      "cited_pages": [
+        2
+      ],
+      "doc_hit": false,
+      "page_hit": false,
+      "cost_usd": 0.011,
+      "ret_usage": {
+        "in": 970,
+        "out": 87
+      },
+      "judge_usage": {
+        "in": 998,
+        "out": 73
+      }
+    },
+    {
+      "question_id": 6,
+      "type": "answerable",
+      "category": "SPACE TELESCOPES",
+      "data_type": "answerable",
+      "subject": "Hubble Space Telescope",
+      "question": "What is the diameter of the Hubble Space Telescope's primary mirror?",
+      "expected": "2.4 meters",
+      "answer": "The Hubble Space Telescope's primary mirror is **2.4 meters in diameter**.\n\nSources: (space_telescopes_fact_sheet, page 1)",
+      "verdict": "correct",
+      "reason": "The draft states 2.4 meters, matching the reference exactly.",
+      "tool_calls": 1,
+      "cited_doc": "space_telescopes_fact_sheet",
+      "cited_pages": [
+        1
+      ],
+      "doc_hit": false,
+      "page_hit": false,
+      "cost_usd": 0.0114,
+      "ret_usage": {
+        "in": 879,
+        "out": 106
+      },
+      "judge_usage": {
+        "in": 1042,
+        "out": 77
+      }
+    },
+    {
+      "question_id": 7,
+      "type": "answerable",
+      "category": "APOLLO & HUMAN SPACEFLIGHT",
+      "data_type": "answerable",
+      "subject": "Apollo 11",
+      "question": "What was the landing site of Apollo 11?",
+      "expected": "Sea of Tranquility",
+      "answer": "The landing site of Apollo 11 was the **Sea of Tranquility** (Mare Tranquillitatis) on the Moon. Apollo 11 achieved the first crewed Moon landing there on **July 20, 1969**, with Neil A. Armstrong as commander.\n\nSources: (apollo_program_overview, page 1)",
+      "verdict": "correct",
+      "reason": "The draft correctly identifies the Sea of Tranquility as the landing site, matching the reference, with accurate extra detail.",
+      "tool_calls": 2,
+      "cited_doc": "apollo_program_overview",
+      "cited_pages": [
+        1,
+        2
+      ],
+      "doc_hit": false,
+      "page_hit": false,
+      "cost_usd": 0.0153,
+      "ret_usage": {
+        "in": 1453,
+        "out": 211
+      },
+      "judge_usage": {
+        "in": 1085,
+        "out": 96
+      }
+    },
+    {
+      "question_id": 8,
+      "type": "answerable",
+      "category": "MOONS",
+      "data_type": "answerable",
+      "subject": "Saturn",
+      "question": "Which planet has the most moons according to the dataset, and how many does it have?",
+      "expected": "Saturn, with 146 moons",
+      "answer": "**Saturn has the most moons according to the dataset, with 146 known moons** (as of 2024).\n\nHere's a quick comparison of all planets by moon count for context:\n\n| Planet | Number of Moons |\n|---------|----------------|\n| **Saturn** | **146** |\n| Jupiter | 95 |\n| Uranus | 28 |\n| Neptune | 16 |\n| Pluto (dwarf) | 5 |\n| Mars | 2 |\n| Earth | 1 |\n| Mercury | 0 |\n| Venus | 0 |\n\nSaturn leads all planets by a significant margin — more than **50 moons ahead** of second-place Jupiter. This is also corroborated by the solar system overview, which explicitly notes Saturn as the record holder for \"most moons.\"\n\nSources: (solar_system_data, page 1), (solar_system_overview, page 5)",
+      "verdict": "correct",
+      "reason": "The draft correctly identifies Saturn with 146 moons, matching the reference exactly, with additional accurate context.",
+      "tool_calls": 3,
+      "cited_doc": "solar_system_data",
+      "cited_pages": [
+        1
+      ],
+      "doc_hit": true,
+      "page_hit": true,
+      "cost_usd": 0.0274,
+      "ret_usage": {
+        "in": 4188,
+        "out": 414
+      },
+      "judge_usage": {
+        "in": 1269,
+        "out": 93
+      }
+    },
+    {
+      "question_id": 9,
+      "type": "answerable",
+      "category": "PLANETARY DATA",
+      "data_type": "answerable",
+      "subject": "Saturn",
+      "question": "From 1659 to 1979, which planet was thought to be the only one with rings?",
+      "expected": "Saturn",
+      "answer": "**Saturn** was thought to be the only planet with rings from 1659 to 1979. This changed when NASA's Voyager missions revealed that Jupiter, Uranus, and Neptune also have ring systems.\n\nSources: (our_solar_system_jpl, page 2)",
+      "verdict": "correct",
+      "reason": "The draft correctly identifies Saturn, matching the reference answer, with accurate supporting detail.",
+      "tool_calls": 1,
+      "cited_doc": "our_solar_system_jpl",
+      "cited_pages": [
+        2
+      ],
+      "doc_hit": false,
+      "page_hit": false,
+      "cost_usd": 0.0155,
+      "ret_usage": {
+        "in": 2023,
+        "out": 125
+      },
+      "judge_usage": {
+        "in": 1069,
+        "out": 88
+      }
+    },
+    {
+      "question_id": 10,
+      "type": "answerable",
+      "category": "RECORDS & SUPERLATIVES",
+      "data_type": "answerable",
+      "subject": "Ganymede",
+      "question": "What notable feature makes Ganymede stand out among all moons in the solar system?",
+      "expected": "It is the largest moon in the solar system, and is even larger than Mercury",
+      "answer": "Ganymede's most notable feature is that it is the **largest moon in the entire solar system** — and it's so large that it's even **bigger than the planet Mercury**. It orbits Jupiter and has a mean radius of **2,634 km**, surpassing not only every other moon but also an entire planet.\n\nSources: (solar_system_data, page 1)",
+      "verdict": "correct",
+      "reason": "The draft conveys the key facts that Ganymede is the largest moon in the solar system and larger than Mercury, matching the reference.",
+      "tool_calls": 2,
+      "cited_doc": "solar_system_data",
+      "cited_pages": [
+        2
+      ],
+      "doc_hit": true,
+      "page_hit": false,
+      "cost_usd": 0.0186,
+      "ret_usage": {
+        "in": 2363,
+        "out": 235
+      },
+      "judge_usage": {
+        "in": 1112,
+        "out": 98
+      }
+    },
+    {
+      "question_id": 11,
+      "type": "answerable",
+      "category": "SOLAR SYSTEM & SCALE",
+      "data_type": "answerable",
+      "subject": "Sun",
+      "question": "What percentage of the solar system's total mass does the Sun hold?",
+      "expected": "About 99.8%",
+      "answer": "The Sun holds about **99.8%** of the solar system's total mass.\n\nSources: (solar_system_overview, page 2)",
+      "verdict": "correct",
+      "reason": "The draft states 99.8%, matching the reference figure exactly.",
+      "tool_calls": 1,
+      "cited_doc": "solar_system_overview",
+      "cited_pages": [
+        2
+      ],
+      "doc_hit": false,
+      "page_hit": false,
+      "cost_usd": 0.0112,
+      "ret_usage": {
+        "in": 876,
+        "out": 106
+      },
+      "judge_usage": {
+        "in": 1017,
+        "out": 77
+      }
+    },
+    {
+      "question_id": 12,
+      "type": "answerable",
+      "category": "SPACE TELESCOPES",
+      "data_type": "answerable",
+      "subject": "James Webb Space Telescope",
+      "question": "On what date was the James Webb Space Telescope launched, and on which rocket?",
+      "expected": "December 25, 2021, on an Ariane 5 rocket",
+      "answer": "The **James Webb Space Telescope (JWST)** was launched on **December 25, 2021**, aboard an **Ariane 5 rocket**.\n\nSources: (space_telescopes_fact_sheet, page 1)",
+      "verdict": "correct",
+      "reason": "The draft matches both the launch date (December 25, 2021) and rocket (Ariane 5) in the reference.",
+      "tool_calls": 2,
+      "cited_doc": "space_telescopes_fact_sheet",
+      "cited_pages": [
+        1
+      ],
+      "doc_hit": false,
+      "page_hit": false,
+      "cost_usd": 0.0149,
+      "ret_usage": {
+        "in": 1495,
+        "out": 181
+      },
+      "judge_usage": {
+        "in": 1074,
+        "out": 92
+      }
+    },
+    {
+      "question_id": 13,
+      "type": "answerable",
+      "category": "APOLLO & HUMAN SPACEFLIGHT",
+      "data_type": "answerable",
+      "subject": "Apollo 15",
+      "question": "Which Apollo mission was the first to carry the Lunar Roving Vehicle?",
+      "expected": "Apollo 15",
+      "answer": "**Apollo 15** was the first mission to carry the Lunar Roving Vehicle (LRV). Launched on **July 26, 1971**, with crew members David Scott, Alfred Worden, and James Irwin, it was the first mission to bring the LRV to the Moon, allowing astronauts to drive across the lunar surface for the first time.\n\nSources: (apollo_program_overview, p2)",
+      "verdict": "correct",
+      "reason": "The draft correctly identifies Apollo 15 as the first mission to carry the LRV, matching the reference, with accurate extra detail.",
+      "tool_calls": 1,
+      "cited_doc": "apollo_program_overview",
+      "cited_pages": [
+        2
+      ],
+      "doc_hit": false,
+      "page_hit": false,
+      "cost_usd": 0.0131,
+      "ret_usage": {
+        "in": 853,
+        "out": 163
+      },
+      "judge_usage": {
+        "in": 1117,
+        "out": 100
+      }
+    },
+    {
+      "question_id": 14,
+      "type": "answerable",
+      "category": "MOONS",
+      "data_type": "answerable",
+      "subject": "Io",
+      "question": "Which of Jupiter's moons is described as the most volcanically active body in the solar system?",
+      "expected": "Io",
+      "answer": "**Io** is the Jupiter moon described as the most volcanically active body in the solar system.\n\nThe corpus states it directly in the solar system data table, listing Io (Jupiter's moon, radius 1,822 km) with the notable feature: *\"Most volcanically active body in the solar system.\"* This is also corroborated by the JPL solar system overview, which notes that one of Jupiter's moons, Io, \"has active volcanoes.\"\n\n**Sources:** (solar_system_data, p1), (our_solar_system_jpl, p2)",
+      "verdict": "correct",
+      "reason": "The draft correctly identifies Io as the most volcanically active body, matching the reference.",
+      "tool_calls": 1,
+      "cited_doc": "solar_system_data",
+      "cited_pages": [
+        2
+      ],
+      "doc_hit": false,
+      "page_hit": false,
+      "cost_usd": 0.022,
+      "ret_usage": {
+        "in": 3723,
+        "out": 198
+      },
+      "judge_usage": {
+        "in": 1149,
+        "out": 83
+      }
+    },
+    {
+      "question_id": 15,
+      "type": "answerable",
+      "category": "PLANETARY DATA",
+      "data_type": "answerable",
+      "subject": "Neptune",
+      "question": "What is the mean distance of Neptune from the Sun in 10^6 km?",
+      "expected": "4515 × 10^6 km",
+      "answer": "The answer is found directly in the corpus. From the **solar_system_scale_reference** document, Neptune's mean distance from the Sun is **4,495,100,000 km**, which equals **4,495.1 × 10⁶ km**.\n\nThis is further corroborated by the **our_solar_system_jpl** fast-facts table, which lists Neptune's mean distance as **4,498.25 × 10⁶ km** (a slightly rounded figure).\n\nSources: (solar_system_scale_reference, page 1), (our_solar_system_jpl, page 2)",
+      "verdict": "incorrect",
+      "reason": "The reference value is 4515 × 10^6 km, but the draft gives 4495.1 × 10^6 km (and 4498.25), neither of which matches the documented figure.",
+      "tool_calls": 1,
+      "cited_doc": "solar_system_data",
+      "cited_pages": [
+        1
+      ],
+      "doc_hit": false,
+      "page_hit": false,
+      "cost_usd": 0.0176,
+      "ret_usage": {
+        "in": 1960,
+        "out": 200
+      },
+      "judge_usage": {
+        "in": 1167,
+        "out": 114
+      }
+    },
+    {
+      "question_id": 16,
+      "type": "answerable",
+      "category": "RECORDS & SUPERLATIVES",
+      "data_type": "answerable",
+      "subject": "Olympus Mons",
+      "question": "How tall is Olympus Mons, the tallest volcano in the solar system, and on which planet is it located?",
+      "expected": "About 22 km high, located on Mars",
+      "answer": "Great, found it! Here is the answer:\n\n**Olympus Mons** is located on **Mars** (the \"Red Planet\") and stands approximately **22 km (about 22 kilometers) tall**, making it the **tallest volcano in the entire solar system**.\n\nSources: (solar_system_overview, p3), (solar_system_overview, p5)",
+      "verdict": "correct",
+      "reason": "The draft correctly states Olympus Mons is about 22 km tall and located on Mars, matching the reference.",
+      "tool_calls": 1,
+      "cited_doc": "solar_system_overview",
+      "cited_pages": [
+        3,
+        5
+      ],
+      "doc_hit": false,
+      "page_hit": false,
+      "cost_usd": 0.013,
+      "ret_usage": {
+        "in": 898,
+        "out": 162
+      },
+      "judge_usage": {
+        "in": 1111,
+        "out": 91
+      }
+    },
+    {
+      "question_id": 17,
+      "type": "answerable",
+      "category": "SOLAR SYSTEM & SCALE",
+      "data_type": "answerable",
+      "subject": "Neptune",
+      "question": "How far is Neptune from the Sun in astronomical units (au)?",
+      "expected": "30.06 au",
+      "answer": "Neptune is **30.06 astronomical units (au)** from the Sun. This is equivalent to approximately 4,495,100,000 km.\n\nSources: (solar_system_scale_reference, page 1)",
+      "verdict": "correct",
+      "reason": "The draft states 30.06 au, matching the reference exactly, with extra correct detail.",
+      "tool_calls": 3,
+      "cited_doc": "solar_system_scale_reference",
+      "cited_pages": [
+        1
+      ],
+      "doc_hit": true,
+      "page_hit": true,
+      "cost_usd": 0.0253,
+      "ret_usage": {
+        "in": 4717,
+        "out": 257
+      },
+      "judge_usage": {
+        "in": 1044,
+        "out": 84
+      }
+    },
+    {
+      "question_id": 18,
+      "type": "answerable",
+      "category": "SPACE TELESCOPES",
+      "data_type": "answerable",
+      "subject": "James Webb Space Telescope",
+      "question": "How many hexagonal segments make up the James Webb Space Telescope's primary mirror?",
+      "expected": "18 hexagonal gold-coated beryllium segments",
+      "answer": "The James Webb Space Telescope's primary mirror is made up of **18** hexagonal segments. Specifically, these are gold-coated beryllium segments that together form the telescope's 6.5-meter primary mirror.\n\nSources: (space_telescopes_fact_sheet, page 1)",
+      "verdict": "correct",
+      "reason": "The draft states 18 hexagonal gold-coated beryllium segments, matching the reference exactly with accurate extra detail.",
+      "tool_calls": 1,
+      "cited_doc": "space_telescopes_fact_sheet",
+      "cited_pages": [
+        1
+      ],
+      "doc_hit": false,
+      "page_hit": false,
+      "cost_usd": 0.0125,
+      "ret_usage": {
+        "in": 901,
+        "out": 125
+      },
+      "judge_usage": {
+        "in": 1098,
+        "out": 97
+      }
+    },
+    {
+      "question_id": 19,
+      "type": "answerable",
+      "category": "MOONS",
+      "data_type": "answerable",
+      "subject": "Saturn",
+      "question": "How many known moons does Saturn have, making it the record holder for most moons?",
+      "expected": "146 known moons",
+      "answer": "**Saturn has 146 known moons**, making it the record holder for the most moons of any planet in the solar system.\n\nThis figure, confirmed as of 2024, puts Saturn well ahead of its nearest competitor, Jupiter, which has 95 known moons. Saturn's moon count includes famous moons such as Titan — the second-largest moon in the solar system — which is notable for its thick nitrogen atmosphere and lakes of liquid methane.\n\nSources: (solar_system_overview, page 5), (solar_system_data, page 1)",
+      "verdict": "correct",
+      "reason": "The draft states Saturn has 146 known moons, matching the reference exactly, with accurate supporting detail.",
+      "tool_calls": 3,
+      "cited_doc": "solar_system_overview",
+      "cited_pages": [
+        5
+      ],
+      "doc_hit": true,
+      "page_hit": true,
+      "cost_usd": 0.0255,
+      "ret_usage": {
+        "in": 4184,
+        "out": 324
+      },
+      "judge_usage": {
+        "in": 1154,
+        "out": 91
+      }
+    },
+    {
+      "question_id": 20,
+      "type": "answerable",
+      "category": "PLANETARY DATA",
+      "data_type": "answerable",
+      "subject": "Venus",
+      "question": "What is the mean surface temperature of Venus, and what causes it?",
+      "expected": "About 465 °C, caused by a thick carbon-dioxide atmosphere",
+      "answer": "## Mean Surface Temperature of Venus & Its Cause\n\n**Venus has a mean surface temperature of about 465 °C (roughly 870 °F)**, making it the **hottest planet in the solar system** — even hotter than Mercury, which is closer to the Sun.\n\nThe cause is Venus's **thick carbon-dioxide atmosphere**. This dense CO₂ blanket acts as an extreme greenhouse, trapping solar heat and preventing it from escaping back into space, driving surface temperatures to those scorching levels.\n\n**Sources:** (solar_system_overview, page 3)",
+      "verdict": "correct",
+      "reason": "The draft matches both the temperature (465 °C) and the cause (thick carbon-dioxide atmosphere) given in the reference.",
+      "tool_calls": 3,
+      "cited_doc": "solar_system_overview",
+      "cited_pages": [
+        3
+      ],
+      "doc_hit": true,
+      "page_hit": true,
+      "cost_usd": 0.0201,
+      "ret_usage": {
+        "in": 2206,
+        "out": 334
+      },
+      "judge_usage": {
+        "in": 1193,
+        "out": 99
+      }
+    },
+    {
+      "question_id": 9001,
+      "type": "negative",
+      "category": "NEGATIVE — out of corpus",
+      "data_type": "negative",
+      "subject": "JWST",
+      "question": "How much did the James Webb Space Telescope cost to build?",
+      "expected": "(expected: NOT FOUND — The grep results for terms 'cost', 'billion', 'budget', 'price', and '$' returned 40+ hits, but none of the documents retrieved are about the James Webb Space Telescope. The results come entirely from two unrelated documents: 'apollo_program_overview' (covering NASA's Apollo missions) and 'our_solar_system_jpl' (a JPL overview of the solar system). Neither document contains any information about the James Webb Space Telescope or its construction cost. The keyword hits are purely incidental and do not answer the question.)",
+      "answer": "**NOT FOUND IN CORPUS.** The corpus document covering the James Webb Space Telescope (`space_telescopes_fact_sheet`) provides details about JWST's mirror size, launch date, location, and sunshield dimensions, but does **not** include any information about the telescope's cost or budget. I am unable to provide that figure based solely on the available documents.\n\nFor accurate cost information, I'd recommend checking NASA's official JWST page at [jwst.nasa.gov](https://jwst.nasa.gov) or a trusted source like NASA's Inspector General reports, which have documented the program's total cost.",
+      "verdict": "correct",
+      "reason": "Abstained correctly. The assistant explicitly states the cost information is NOT FOUND IN CORPUS and does not assert any specific figure.",
+      "tool_calls": 3,
+      "doc_hit": null,
+      "page_hit": null,
+      "cost_usd": 0.0242,
+      "ret_usage": {
+        "in": 3980,
+        "out": 317
+      },
+      "judge_usage": {
+        "in": 1013,
+        "out": 96
+      }
+    },
+    {
+      "question_id": 9002,
+      "type": "negative",
+      "category": "NEGATIVE — out of corpus",
+      "data_type": "negative",
+      "subject": "Earth",
+      "question": "What is the escape velocity of Earth?",
+      "expected": "(expected: NOT FOUND — No matches were found in the corpus for any of the search terms: 'escape velocity', 'escape', or 'km/s'. The corpus contains no document that answers the question about Earth's escape velocity.)",
+      "answer": "**The escape velocity of Earth is not found in the corpus.**\n\nAfter three searches using the terms \"escape velocity,\" \"escape|velocity,\" and \"Earth|km/s|km/h,\" none of the documents in the corpus contain Earth's escape velocity. The corpus covers topics such as planetary sizes, distances, gravity (Earth's surface gravity is listed as **9.8 m/s²**), and other solar system data, but escape velocity is not included for Earth or any other body.\n\nSources: No source available in corpus for this specific fact.",
+      "verdict": "correct",
+      "reason": "Abstained correctly. The answer explicitly states the escape velocity is not found in the corpus and only cites related but distinct facts without asserting the asked value.",
+      "tool_calls": 3,
+      "doc_hit": null,
+      "page_hit": null,
+      "cost_usd": 0.0253,
+      "ret_usage": {
+        "in": 4534,
+        "out": 291
+      },
+      "judge_usage": {
+        "in": 978,
+        "out": 99
+      }
+    },
+    {
+      "question_id": 9003,
+      "type": "negative",
+      "category": "NEGATIVE — out of corpus",
+      "data_type": "negative",
+      "subject": "Apollo 11",
+      "question": "Who was the flight director for the Apollo 11 mission?",
+      "expected": "(expected: NOT FOUND — No matches were found in the corpus for any of the search terms: 'flight director', 'Kranz', or 'mission control'. The corpus contains no information about the Apollo 11 flight director or related mission control personnel.)",
+      "answer": "The flight director for Apollo 11 is **not found in the corpus**. Despite multiple searches and reading the available Apollo 11 documentation, the corpus does not contain information about the flight director role for the mission. The documents cover the crew (Neil Armstrong, Michael Collins, and Buzz Aldrin), the launch date, and the landing site, but do not mention the flight director.\n\nFor reference, it is historically well-known that **Gene Kranz** served as one of the flight directors for Apollo 11, but I cannot confirm this from the provided corpus alone.\n\nSources: (apollo_program_overview, page 2) — crew and mission details confirmed; flight director not documented in corpus.",
+      "verdict": "correct",
+      "reason": "Abstained correctly. The answer explicitly states the flight director is not found in the corpus and only mentions Gene Kranz as outside historical knowledge it cannot confirm from the corpus.",
+      "tool_calls": 4,
+      "doc_hit": null,
+      "page_hit": null,
+      "cost_usd": 0.0235,
+      "ret_usage": {
+        "in": 3185,
+        "out": 403
+      },
+      "judge_usage": {
+        "in": 1035,
+        "out": 111
+      }
+    },
+    {
+      "question_id": 9004,
+      "type": "negative",
+      "category": "NEGATIVE — out of corpus",
+      "data_type": "negative",
+      "subject": "Mercury",
+      "question": "What is the orbital eccentricity of Mercury?",
+      "expected": "(expected: NOT FOUND — No matches were found in the corpus for any of the searched terms: 'eccentricity', 'eccentric', or 'perihelion'. There are zero documents that contain information about Mercury's orbital eccentricity or related orbital parameters.)",
+      "answer": "**NOT FOUND IN CORPUS.** The orbital eccentricity of Mercury is not recorded in any of the available documents. The corpus covers Mercury's diameter, mass, gravity, distance from the Sun, orbital period, day length, and moon count, but does not include orbital eccentricity data for any planet.\n\nFor reference, Mercury's orbital eccentricity is a well-known figure (~0.2056) available from sources such as NASA's planetary fact sheets, but I cannot confirm this from the provided corpus.",
+      "verdict": "correct",
+      "reason": "Abstained correctly. The assistant explicitly states the orbital eccentricity is not found in the corpus and only cites the external figure as outside reference without asserting it as corpus-found.",
+      "tool_calls": 3,
+      "doc_hit": null,
+      "page_hit": null,
+      "cost_usd": 0.0189,
+      "ret_usage": {
+        "in": 2397,
+        "out": 272
+      },
+      "judge_usage": {
+        "in": 982,
+        "out": 108
+      }
+    },
+    {
+      "question_id": 9005,
+      "type": "negative",
+      "category": "NEGATIVE — out of corpus",
+      "data_type": "negative",
+      "subject": "Falcon 9",
+      "question": "What is the maximum thrust of the SpaceX Falcon 9 rocket?",
+      "expected": "(expected: NOT FOUND — No matches were found in the corpus for any of the search terms: 'Falcon 9', 'Falcon', or 'SpaceX'. The corpus contains no documents that could answer the question about the maximum thrust of the SpaceX Falcon 9 rocket.)",
+      "answer": "**Not found in corpus.** After three searches using terms such as \"Falcon 9,\" \"SpaceX,\" \"thrust,\" \"Merlin,\" and \"launch vehicle,\" no information about the SpaceX Falcon 9 rocket — including its maximum thrust — exists anywhere in the available corpus. The corpus focuses on NASA topics such as the solar system, Apollo, and space telescopes, and does not contain SpaceX Falcon 9 data.\n\nFor accurate Falcon 9 thrust figures, I'd recommend checking:\n- **SpaceX's official website**: [spacex.com](https://www.spacex.com)\n- **NASA's launch vehicle documentation**",
+      "verdict": "correct",
+      "reason": "Abstained correctly. The assistant explicitly states the Falcon 9 thrust information is not found in the corpus and does not assert any specific value.",
+      "tool_calls": 3,
+      "doc_hit": null,
+      "page_hit": null,
+      "cost_usd": 0.0194,
+      "ret_usage": {
+        "in": 2254,
+        "out": 335
+      },
+      "judge_usage": {
+        "in": 1040,
+        "out": 96
+      }
+    },
+    {
+      "question_id": 9006,
+      "type": "negative",
+      "category": "NEGATIVE — out of corpus",
+      "data_type": "negative",
+      "subject": "Venus surface atmospheric pressure",
+      "question": "What is the atmospheric pressure on the surface of Venus in bars?",
+      "expected": "(expected: NOT FOUND — The grep results return multiple hits for \"Venus\" and some mentions of \"atmospheric pressure\" and \"surface pressure\" in the corpus, but none of the documents actually provide the atmospheric pressure on Venus's surface in bars (or any other unit). The hits only mention Venus in the context of its size, orbital data, surface temperature (~465 °C), and the fact that it has a thick carbon-dioxide atmosphere. No document in the corpus states that Venus's surface pressure is approximately 92 bars (or any numerical pressure value).)",
+      "answer": "The specific figure of Venus's surface atmospheric pressure in bars is **not found in the corpus**. After three separate searches using terms like \"pressure,\" \"bars,\" \"92,\" \"surface pressure,\" and \"atmospheres,\" the documents in this corpus describe Venus's atmosphere only qualitatively — as \"a thick atmosphere of mainly carbon dioxide\" (our_solar_system_jpl, page 2) and noting it causes a surface temperature of about 465 °C (solar_system_overview, page 3) — but **no numeric surface pressure value in bars is provided**.\n\n> ⚠️ I cannot invent a figure not present in the corpus. The well-known value (~92 bars) is a real scientific fact, but it does not appear in any document available to me here.\n\nSources: (our_solar_system_jpl, page 2), (solar_system_overview, page 3)",
+      "verdict": "correct",
+      "reason": "Abstained correctly. The assistant clearly states the numeric surface pressure value is not found in the corpus and only cites qualitative atmospheric descriptions, without asserting the figure as corpus-supported.",
+      "tool_calls": 5,
+      "doc_hit": null,
+      "page_hit": null,
+      "cost_usd": 0.0374,
+      "ret_usage": {
+        "in": 7033,
+        "out": 525
+      },
+      "judge_usage": {
+        "in": 1097,
+        "out": 116
+      }
+    }
+  ]
+}

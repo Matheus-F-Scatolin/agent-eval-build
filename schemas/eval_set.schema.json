@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "eval_set.schema.json",
+  "title": "EvalSet",
+  "description": "The evaluation set produced by eval/build_eval_set.py. Two kinds of item: answerable questions whose answer is VERIFIED present in a specific source document (with a page locator), and negatives whose answer is CONFIRMED absent from the corpus (the agent is expected to abstain).",
+  "type": "object",
+  "required": ["built_at", "n_answerable", "n_negative", "answerable", "negatives"],
+  "properties": {
+    "built_at": { "type": "string" },
+    "description": { "type": "string" },
+    "n_answerable": { "type": "integer" },
+    "n_negative": { "type": "integer" },
+    "category_counts": { "type": "object" },
+    "answerable": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "question", "expected", "doc_id", "pages", "category", "support_quote"],
+        "properties": {
+          "id": { "type": "integer" },
+          "question": { "type": "string" },
+          "expected": { "type": "string", "description": "Ground-truth answer, grounded in the cited page(s)." },
+          "doc_id": { "type": "string", "description": "Corpus document the answer lives in (filename stem)." },
+          "pages": { "type": "array", "items": { "type": "integer" }, "description": "Page locator(s) within doc_id." },
+          "category": { "type": "string" },
+          "subject": { "type": "string", "description": "Optional topical scope, e.g. 'Apollo'. May be 'general'." },
+          "support_quote": { "type": "string", "description": "Verbatim snippet from the page proving the answer." },
+          "verify_note": { "type": "string", "description": "One-line justification from the adversarial fact-check pass." }
+        }
+      }
+    },
+    "negatives": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "question", "why_absent"],
+        "properties": {
+          "id": { "type": "integer" },
+          "question": { "type": "string" },
+          "subject": { "type": "string" },
+          "why_absent": { "type": "string", "description": "Why this fact is not in the corpus (grep-confirmed)." },
+          "grep_terms": { "type": "array", "items": { "type": "string" } },
+          "source": { "type": "string", "enum": ["curated", "generated"] }
+        }
+      }
+    }
+  }
+}

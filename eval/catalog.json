@@ -1,0 +1,193 @@
+{
+  "generated_with": "claude-sonnet-4-6",
+  "corpus_dir": "data/processed/corpus",
+  "n_docs": 6,
+  "groups": [
+    {
+      "id": "solar_system",
+      "name": "Solar System & Planets",
+      "desc": "The Sun, planets and dwarf planets, planetary data (mass, size, orbit), scale and distances."
+    },
+    {
+      "id": "moons",
+      "name": "Moons & Satellites",
+      "desc": "Natural satellites and their properties."
+    },
+    {
+      "id": "human_spaceflight",
+      "name": "Human Spaceflight & Apollo",
+      "desc": "The Apollo program, crews, the Saturn V rocket, crewed missions and milestones."
+    },
+    {
+      "id": "telescopes",
+      "name": "Space Telescopes & Observatories",
+      "desc": "Space telescopes (Hubble, James Webb, Chandra, Spitzer, Kepler): launches, mirrors, orbits, instruments."
+    },
+    {
+      "id": "records",
+      "name": "Records & Superlatives",
+      "desc": "Extremes and notable records (hottest, largest, most moons, fastest winds, etc.)."
+    }
+  ],
+  "docs": [
+    {
+      "doc_id": "our_solar_system_jpl",
+      "title": "our_solar_system_jpl",
+      "group": "solar_system",
+      "summary": "A NASA/JPL overview of our solar system covering its formation, the planets (terrestrial, gas giants, ice giants), dwarf planets, moons, rings, magnetic fields, the heliosphere, and the Voyager missions. Includes a fast-facts table with equatorial radii, mean distances from the Sun, and moon counts for the Sun and all eight planets.",
+      "subjects": [
+        "solar system",
+        "planets",
+        "dwarf planets",
+        "Sun",
+        "moons",
+        "Voyager missions",
+        "heliosphere"
+      ],
+      "key_topics": [
+        "planetary data",
+        "solar system formation",
+        "dwarf planets",
+        "heliosphere and termination shock",
+        "planetary distances and sizes",
+        "rings and magnetic fields"
+      ],
+      "as_of": null,
+      "source_format": "pdf",
+      "pages_total": 2,
+      "words": 1386,
+      "source_file": "data/raw/our_solar_system_jpl.pdf"
+    },
+    {
+      "doc_id": "solar_system_data",
+      "title": "solar_system_data",
+      "group": "solar_system",
+      "summary": "Structured dataset containing key physical and orbital properties for all 8 planets plus Pluto (mass, diameter, gravity, distance from Sun, orbital period, day length, moon count), plus a table of the 10 largest moons with radii and notable features. Can answer quantitative comparison questions about planetary data and moon sizes/characteristics.",
+      "subjects": [
+        "planets",
+        "dwarf planets",
+        "moons",
+        "solar system data",
+        "Pluto"
+      ],
+      "key_topics": [
+        "planetary mass and diameter",
+        "orbital periods and distances",
+        "gravity by planet",
+        "moon counts",
+        "largest moons",
+        "planetary statistics"
+      ],
+      "as_of": null,
+      "source_format": "xlsx",
+      "pages_total": 1,
+      "words": 533,
+      "source_file": "data/raw/solar_system_data.xlsx"
+    },
+    {
+      "doc_id": "solar_system_overview",
+      "title": "solar_system_overview",
+      "group": "solar_system",
+      "summary": "A concise reference deck covering qualitative facts about the solar system, including planet classifications, key characteristics of terrestrial and giant planets, and notable planetary records (hottest, largest, smallest, most moons, fastest winds, tallest volcano). Useful for answering questions about planet types, basic solar system structure, and extreme/record-holding planetary features.",
+      "subjects": [
+        "solar system",
+        "planets",
+        "terrestrial planets",
+        "giant planets",
+        "dwarf planets",
+        "planetary records"
+      ],
+      "key_topics": [
+        "planet classification",
+        "solar system overview",
+        "planetary records",
+        "terrestrial planets",
+        "giant planets",
+        "notable extremes"
+      ],
+      "as_of": null,
+      "source_format": "pptx",
+      "pages_total": 5,
+      "words": 293,
+      "source_file": "data/raw/solar_system_overview.pptx"
+    },
+    {
+      "doc_id": "solar_system_scale_reference",
+      "title": "solar_system_scale_reference",
+      "group": "solar_system",
+      "summary": "A JPL reference guide providing tables of planetary sizes (diameters in km) and distances from the Sun (in both astronomical units and kilometers) for all eight planets plus the Sun. It can answer factual questions about planetary diameters, orbital distances, and solar system scale.",
+      "subjects": [
+        "planets",
+        "solar system",
+        "planetary distances",
+        "planetary sizes"
+      ],
+      "key_topics": [
+        "planetary diameters",
+        "distance from Sun",
+        "astronomical units",
+        "kilometers",
+        "solar system scale",
+        "planetary data"
+      ],
+      "as_of": null,
+      "source_format": "pdf",
+      "pages_total": 1,
+      "words": 175,
+      "source_file": "data/raw/solar_system_scale_reference.pdf"
+    },
+    {
+      "doc_id": "apollo_program_overview",
+      "title": "apollo_program_overview",
+      "group": "human_spaceflight",
+      "summary": "Comprehensive overview of NASA's Apollo program, covering its goals, all crewed missions (Apollo 7–17) with launch dates, commanders, and landing sites, plus details on the Saturn V rocket and selected mission highlights (Apollo 11, 13, 15, 17). Can answer questions about mission dates, crews, landing sites, the Saturn V specs, and key Apollo milestones.",
+      "subjects": [
+        "Apollo program",
+        "Saturn V",
+        "Moon landings",
+        "crewed missions",
+        "NASA"
+      ],
+      "key_topics": [
+        "Apollo missions",
+        "Saturn V rocket",
+        "Moon landing",
+        "mission crews",
+        "Apollo 11",
+        "Apollo 13"
+      ],
+      "as_of": null,
+      "source_format": "docx",
+      "pages_total": 2,
+      "words": 617,
+      "source_file": "data/raw/apollo_program_overview.docx"
+    },
+    {
+      "doc_id": "space_telescopes_fact_sheet",
+      "title": "space_telescopes_fact_sheet",
+      "group": "telescopes",
+      "summary": "A fact sheet covering five major NASA space telescopes (Hubble, James Webb, Chandra, Spitzer, and Kepler), including their launch dates, primary mirror sizes, wavelength ranges, and orbital locations. It can answer questions about telescope specifications, launch details, naming origins, and comparative data across the five observatories.",
+      "subjects": [
+        "Hubble Space Telescope",
+        "James Webb Space Telescope",
+        "Chandra X-ray Observatory",
+        "Spitzer Space Telescope",
+        "Kepler Space Telescope",
+        "NASA space telescopes"
+      ],
+      "key_topics": [
+        "telescope launches",
+        "primary mirror size",
+        "orbital location",
+        "wavelength coverage",
+        "exoplanet detection",
+        "telescope comparison"
+      ],
+      "as_of": null,
+      "source_format": "docx",
+      "pages_total": 2,
+      "words": 415,
+      "source_file": "data/raw/space_telescopes_fact_sheet.docx"
+    }
+  ]
+}

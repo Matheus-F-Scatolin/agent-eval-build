@@ -1,0 +1,13 @@
+# Runtime dependencies for the ingestion + evaluation pipeline.
+anthropic>=0.40
+pymupdf>=1.24        # PDF rendering (page -> PNG) for the VLM route
+openpyxl>=3.1        # spreadsheet cell-read route (.xlsx)
+
+# Only needed to RE-AUTHOR the demo source docs (tools/author_sources/make_sources.py):
+#   python-docx>=1.1
+#   python-pptx>=0.6
+#
+# System dependency (not pip): LibreOffice ("soffice") is required to convert
+# .docx / .pptx into PDF before the VLM extracts each page.
+#   macOS:  brew install --cask libreoffice
+#   Debian: apt-get install libreoffice

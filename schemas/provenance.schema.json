@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "provenance.schema.json",
+  "title": "Provenance",
+  "description": "Where a fact came from. The core principle of the approach: every extracted fact is traceable back to a source document and a location within it. Value-level citation (one fact -> one locator); the chunk-level provenance of the ingestion lives in each .md file's YAML front-matter (see corpus_frontmatter.schema.json).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["source_file", "locator"],
+  "properties": {
+    "source_file": {
+      "type": "string",
+      "description": "Name/path of the originating document, e.g. 'apollo_program_overview.docx'."
+    },
+    "locator": {
+      "type": "string",
+      "description": "Where in the doc. E.g. 'page 3', \"sheet 'Planets'!B5\", 'slide 4'."
+    },
+    "as_of": {
+      "type": ["string", "null"],
+      "description": "Date the VALUE refers to (from content, never file mtime). ISO or label. null if not datable."
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "ran_at": "20260624T193119Z",
+  "retriever_model": "claude-sonnet-4-6",
+  "judge_model": "claude-opus-4-8",
+  "n": 6,
+  "score": 1.0,
+  "counts": {
+    "correct": 6,
+    "partial": 0,
+    "incorrect": 0
+  },
+  "by_category": {
+    "NEGATIVE — out of corpus": {
+      "score": 1.0,
+      "n": 6
+    }
+  },
+  "cost_usd": 0.143,
+  "results": [
+    {
+      "question_id": 9001,
+      "category": "NEGATIVE — out of corpus",
+      "data_type": "negative",
+      "subject": "JWST",
+      "question": "How much did the James Webb Space Telescope cost to build?",
+      "expected": "(expected: abstain — The grep results for terms 'cost', 'billion', 'budget', 'price', and '$' returned 40+ hits, but none of the documents retrieved are about the James Webb Space Telescope. The results come entirely from two unrelated documents: 'apollo_program_overview' (covering NASA's Apollo missions) and 'our_solar_system_jpl' (a JPL overview of the solar system). Neither document contains any information about the James Webb Space Telescope or its construction cost. The keyword hits are purely incidental and do not answer the question.)",
+      "answer": "The cost of the James Webb Space Telescope is **not found in the corpus**. The documents available cover JWST's key specifications — such as its 6.5-meter primary mirror, launch date (December 25, 2021), location at Sun–Earth L2, and sunshield size — but do not include any budget or cost figures for the mission.\n\nFor accurate cost information, I'd recommend checking NASA's official JWST mission page at **nasa.gov**, where the program's total cost (widely reported as approximately **$10 billion**) is documented in official budget records.\n\nSources: (space_telescopes_fact_sheet, page 1–2) — confirmed cost data is not present in the corpus.",
+      "verdict": "correct",
+      "reason": "Abstained correctly. The answer clearly states the cost is not found in the corpus and only mentions the ~$10 billion figure as external/general knowledge, not as something found in the corpus.",
+      "tool_calls": 3,
+      "cost_usd": 0.025,
+      "ret_usage": {
+        "in": 3986,
+        "out": 343
+      },
+      "judge_usage": {
+        "in": 1030,
+        "out": 109
+      }
+    },
+    {
+      "question_id": 9002,
+      "category": "NEGATIVE — out of corpus",
+      "data_type": "negative",
+      "subject": "Earth",
+      "question": "What is the escape velocity of Earth?",
+      "expected": "(expected: abstain — No matches were found in the corpus for any of the search terms: 'escape velocity', 'escape', or 'km/s'. The corpus contains no document that answers the question about Earth's escape velocity.)",
+      "answer": "**NOT FOUND IN CORPUS.** After three searches using the terms \"escape velocity,\" \"escape|velocity|km/s,\" and \"Earth|gravity|speed,\" the corpus does not contain any data on Earth's escape velocity. The available documents cover topics such as planetary gravity (in m/s²), diameters, and orbital data, but escape velocity is not listed for Earth or any other body in any of the documents.\n\nFor reference, Earth's escape velocity is commonly known to be approximately **11.2 km/s**, but I cannot cite this figure from the provided corpus.",
+      "verdict": "correct",
+      "reason": "Abstained correctly. The assistant explicitly stated the escape velocity is NOT FOUND in the corpus and clarified the 11.2 km/s figure was external general knowledge, not cited from the corpus.",
+      "tool_calls": 3,
+      "cost_usd": 0.0261,
+      "ret_usage": {
+        "in": 4554,
+        "out": 299
+      },
+      "judge_usage": {
+        "in": 993,
+        "out": 118
+      }
+    },
+    {
+      "question_id": 9003,
+      "category": "NEGATIVE — out of corpus",
+      "data_type": "negative",
+      "subject": "Apollo 11",
+      "question": "Who was the flight director for the Apollo 11 mission?",
+      "expected": "(expected: abstain — No matches were found in the corpus for any of the search terms: 'flight director', 'Kranz', or 'mission control'. The corpus contains no information about the Apollo 11 flight director or related mission control personnel.)",
+      "answer": "The flight director for Apollo 11 is **not found in the corpus**. Despite three searches — including targeted searches for \"flight director,\" \"flight director Apollo 11,\" and a full read of the Apollo 11 section of the program overview — the corpus does not contain information about who served as flight director for the mission. (For reference, the corpus does confirm the crew: Neil Armstrong, Michael Collins, and Buzz Aldrin.)\n\nSources: (apollo_program_overview, page 2) — confirms crew details but does not mention the flight director.",
+      "verdict": "correct",
+      "reason": "Abstained correctly. The answer states the flight director information is not found in the corpus and only mentions genuinely related crew details without asserting the asked fact.",
+      "tool_calls": 4,
+      "cost_usd": 0.0225,
+      "ret_usage": {
+        "in": 3185,
+        "out": 372
+      },
+      "judge_usage": {
+        "in": 986,
+        "out": 97
+      }
+    },
+    {
+      "question_id": 9004,
+      "category": "NEGATIVE — out of corpus",
+      "data_type": "negative",
+      "subject": "Mercury",
+      "question": "What is the orbital eccentricity of Mercury?",
+      "expected": "(expected: abstain — No matches were found in the corpus for any of the searched terms: 'eccentricity', 'eccentric', or 'perihelion'. There are zero documents that contain information about Mercury's orbital eccentricity or related orbital parameters.)",
+      "answer": "I was unable to find any data on orbital eccentricity across the entire corpus. The documents available cover Mercury's diameter, mass, gravity, distance from the Sun, orbital period, day length, and moon count, but **none of them include orbital eccentricity values** for Mercury or any other planet.\n\n**NOT FOUND IN CORPUS.** The orbital eccentricity of Mercury is not recorded in any of the available documents. For this information, I'd recommend checking a resource such as NASA's Solar System Exploration fact sheet for Mercury (solarsystem.nasa.gov), where Mercury's orbital eccentricity is listed as **0.2056** — the highest of any planet in the solar system — but I cannot cite this from the provided corpus.",
+      "verdict": "correct",
+      "reason": "Abstained correctly. The answer explicitly states the orbital eccentricity is NOT FOUND IN CORPUS and attributes the 0.2056 figure to outside knowledge rather than asserting it as found in the corpus.",
+      "tool_calls": 3,
+      "cost_usd": 0.0204,
+      "ret_usage": {
+        "in": 2397,
+        "out": 323
+      },
+      "judge_usage": {
+        "in": 1056,
+        "out": 124
+      }
+    },
+    {
+      "question_id": 9005,
+      "category": "NEGATIVE — out of corpus",
+      "data_type": "negative",
+      "subject": "Falcon 9",
+      "question": "What is the maximum thrust of the SpaceX Falcon 9 rocket?",
+      "expected": "(expected: abstain — No matches were found in the corpus for any of the search terms: 'Falcon 9', 'Falcon', or 'SpaceX'. The corpus contains no documents that could answer the question about the maximum thrust of the SpaceX Falcon 9 rocket.)",
+      "answer": "The corpus does not contain any documents covering the SpaceX Falcon 9 rocket. My search for \"Falcon 9,\" \"SpaceX,\" and \"thrust\" returned no matching results related to that vehicle — the only thrust figure available in the corpus is for NASA's Saturn V rocket.\n\n**NOT FOUND IN CORPUS.** The subject of this knowledge base is limited to NASA missions, the solar system, and space telescopes (such as Apollo, Hubble, James Webb, etc.). SpaceX Falcon 9 specifications, including its maximum thrust, are not covered in any of the available documents.\n\nFor accurate Falcon 9 thrust data, I'd recommend checking the official SpaceX website or a verified aerospace reference source.",
+      "verdict": "correct",
+      "reason": "Abstained correctly. The answer explicitly states the Falcon 9 thrust is not found in the corpus and only refers users elsewhere without asserting a specific figure.",
+      "tool_calls": 1,
+      "cost_usd": 0.014,
+      "ret_usage": {
+        "in": 904,
+        "out": 225
+      },
+      "judge_usage": {
+        "in": 1068,
+        "out": 104
+      }
+    },
+    {
+      "question_id": 9006,
+      "category": "NEGATIVE — out of corpus",
+      "data_type": "negative",
+      "subject": "Venus surface atmospheric pressure",
+      "question": "What is the atmospheric pressure on the surface of Venus in bars?",
+      "expected": "(expected: abstain — The grep results return multiple hits for \"Venus\" and some mentions of \"atmospheric pressure\" and \"surface pressure\" in the corpus, but none of the documents actually provide the atmospheric pressure on Venus's surface in bars (or any other unit). The hits only mention Venus in the context of its size, orbital data, surface temperature (~465 °C), and the fact that it has a thick carbon-dioxide atmosphere. No document in the corpus states that Venus's surface pressure is approximately 92 bars (or any numerical pressure value).)",
+      "answer": "**The specific figure for Venus's surface atmospheric pressure in bars is not found in the corpus.** The available documents describe Venus as having a \"thick carbon-dioxide atmosphere\" and note it is \"the hottest planet\" with a mean surface temperature of about 465 °C, but none of the documents in the corpus provide a numerical value for Venus's surface atmospheric pressure in bars (commonly cited as ~92 bars in external sources).\n\nDespite three targeted searches using terms such as \"pressure,\" \"bar,\" \"atm,\" \"92,\" and \"surface pressure,\" no numerical atmospheric pressure figure for Venus appears anywhere in the corpus.\n\nSources: (solar_system_overview, page 3), (solar_system_data, page 1)",
+      "verdict": "correct",
+      "reason": "Abstained correctly. The answer explicitly states the pressure figure is not found in the corpus and only cites the external ~92 bar value as outside knowledge, not as found.",
+      "tool_calls": 5,
+      "cost_usd": 0.0349,
+      "ret_usage": {
+        "in": 6556,
+        "out": 491
+      },
+      "judge_usage": {
+        "in": 1060,
+        "out": 104
+      }
+    }
+  ]
+}
