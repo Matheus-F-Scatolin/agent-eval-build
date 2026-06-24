@@ -13,21 +13,16 @@ authored from public-domain facts, so the whole corpus is safe to share. The
 *approach* is exactly the one we use internally on a private document set — only the
 documents are different.
 
-```
-source docs ──▶ [ Pipeline 1: ingestion ] ──▶ corpus of .md ──▶ [ catalog ]
-  (pdf/docx/                (VLM-per-page,            (provenance        (navigation
-   pptx/xlsx)                openpyxl for xlsx)        front-matter)        map)
-                                                          │
-                        [ build eval set ] ◀──────────────┤
-                     (generate → adversarially verify       │
-                      → grep-confirm negatives)              ▼
-                              │                       [ agentic retriever ]
-                              ▼                      (grep / read_page / read_doc;
-                        eval_set.json  ──────────▶    cite sources or say NOT FOUND)
-                                                          │
-                                                          ▼
-                                                  [ run eval + LLM judge ]
-                                              answer-correctness · recall · abstention
+```mermaid
+flowchart TD
+    src["source docs<br/>(pdf/docx/pptx/xlsx)"] --> ingest["Pipeline 1: ingestion<br/>(VLM-per-page, openpyxl for xlsx)"]
+    ingest --> corpus["corpus of .md<br/>(provenance front-matter)"]
+    corpus --> catalog["catalog<br/>(navigation map)"]
+    catalog --> buildeval["build eval set<br/>(generate → adversarially verify → grep-confirm negatives)"]
+    buildeval --> evalset["eval_set.json"]
+    catalog --> retriever["agentic retriever<br/>(grep / read_page / read_doc;<br/>cite sources or say NOT FOUND)"]
+    evalset --> runeval["run eval + LLM judge<br/>(answer-correctness · recall · abstention)"]
+    retriever --> runeval
 ```
 
 ## Why it's built this way
@@ -135,9 +130,10 @@ undercounts "found the source." It's a measurement nuance worth knowing, not a p
 
 ### Inspect the run
 [`eval/build_viz.py`](eval/build_viz.py) bundles the corpus, prompt, tools and results
-into a single offline `eval/inspector.html`. Open it in a browser to (a) **be the LLM**
-— issue tool calls and see the real `tool_result` computed against the corpus — and
-(b) browse every question with its answer, judge verdict, and recall.
+into a single offline **[`eval/inspector.html`](eval/inspector.html)** (committed — open
+it directly in a browser). Use it to (a) **be the LLM** — issue tool calls and see the
+real `tool_result` computed against the corpus — and (b) browse every question with its
+answer, judge verdict, and recall.
 
 ## Run it yourself
 
